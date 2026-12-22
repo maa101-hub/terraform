@@ -378,14 +378,4 @@ A record mapping Terraform resource addresses to real infrastructure objects and
 
 ---
 
-## ✅ Day 01 — Learning Checklist
-
-- [x] Terraform introduction and history
-- [x] Infrastructure as Code and manual provisioning problems
-- [x] Terraform vs Ansible
-- [x] Installation and GPG key
-- [x] HCL and blocks
-- [x] Resources, variables and outputs
-- [x] Terraform workflow
-
 **Additional revision:** State management and safe GitHub project structure.
